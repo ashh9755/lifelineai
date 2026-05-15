@@ -1,0 +1,10 @@
+command:
+  - /bin/sh
+  - -c
+  - "gunicorn app:app -w 2 -k uvicorn.workers.UvicornWorker --bind 0.0.0.0:$DATABRICKS_APP_PORT"
+
+env:
+  - name: DATABRICKS_WAREHOUSE_ID
+    value: "6b07d6f63039015e"
+  - name: GENIE_SPACE_ID
+    value: "01f14de2f33d1b3d9b3f483fbb87805d"

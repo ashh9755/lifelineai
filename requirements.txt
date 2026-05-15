@@ -1,0 +1,6 @@
+fastapi
+gunicorn
+uvicorn[standard]
+databricks-sql-connector
+requests
+pydantic

@@ -1,0 +1,24 @@
+# This is a Databricks asset bundle definition for lifeline_app.
+# The Databricks extension requires databricks.yml configuration file.
+# See https://docs.databricks.com/dev-tools/bundles/index.html for documentation.
+bundle:
+  name: lifeline_app
+
+sync:
+  exclude:
+    - client/node_modules
+    - client/src
+    - __pycache__
+    - .vscode
+
+targets:
+  dev:
+    mode: development
+    default: true
+    workspace:
+      host: https://dbc-ce7b3be3-a553.cloud.databricks.com
+  ## Optionally, there could be 'staging' or 'prod' targets here.
+  #
+  # prod:
+  #   workspace:
+  #     host: https://dbc-ce7b3be3-a553.cloud.databricks.com
